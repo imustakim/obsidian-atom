@@ -2,7 +2,7 @@
   "name": "obsidian-atom",
   "displayName": "Obsidian Atom",
   "description": "A refined pitch-black VS Code theme (with a Soft daytime charcoal-black variant) built on Atom Dark-inspired syntax highlighting, crisp file tab hierarchy, exact-color scope guides, semantic modifiers, and tailored scopes for PHP, Twig, JavaScript, Python, Shell, SQL, and Docker.",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "publisher": "imustakim",
   "author": {
     "name": "imustakim",

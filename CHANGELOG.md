@@ -2,6 +2,11 @@
 
 All notable changes to **Obsidian Atom** are documented in this file.
 
+## [1.5.2] - 2026-12-22
+
+### Changed
+- Updated Marketplace documentation, license metadata, and package keywords.
+
 ## [1.5.1] - 2026-12-22
 
 ### Changed
