@@ -2,6 +2,11 @@
 
 All notable changes to **Obsidian Atom** are documented in this file.
 
+## [1.5.3] - 2026-12-22
+
+### Changed
+- Streamlined README for clearer presentation on GitHub and the VS Code Marketplace.
+
 ## [1.5.2] - 2026-12-22
 
 ### Changed
