@@ -1,0 +1,69 @@
+{
+  "name": "obsidian-atom",
+  "displayName": "Obsidian Atom",
+  "description": "A refined pitch-black VS Code theme (with a Soft daytime charcoal-black variant) built on Atom Dark-inspired syntax highlighting, crisp file tab hierarchy, exact-color scope guides, semantic modifiers, and tailored scopes for PHP, Twig, JavaScript, Python, Shell, SQL, and Docker.",
+  "version": "1.5.1",
+  "publisher": "imustakim",
+  "author": {
+    "name": "imustakim",
+    "url": "https://github.com/imustakim"
+  },
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "qna": "marketplace",
+  "homepage": "https://github.com/imustakim/obsidian-atom#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/imustakim/obsidian-atom.git"
+  },
+  "bugs": {
+    "url": "https://github.com/imustakim/obsidian-atom/issues"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "black",
+    "pitch-black",
+    "oled",
+    "obsidian",
+    "atom",
+    "one-dark",
+    "php",
+    "twig",
+    "javascript",
+    "python",
+    "sql",
+    "shell"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate-themes.mjs",
+    "package": "npx @vscode/vsce package",
+    "publish:marketplace": "npx @vscode/vsce publish",
+    "publish:ovsx": "npx ovsx publish"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Obsidian Atom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Obsidian-Atom-color-theme.json"
+      },
+      {
+        "label": "Obsidian Atom Soft",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Obsidian-Atom-Soft-color-theme.json"
+      }
+    ]
+  }
+}
