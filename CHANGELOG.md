@@ -2,6 +2,11 @@
 
 All notable changes to **Obsidian Atom** are documented in this file.
 
+## [1.5.4] - 2026-12-22
+
+### Changed
+- Removed badges from README for a cleaner Marketplace and GitHub page.
+
 ## [1.5.3] - 2026-12-22
 
 ### Changed
