@@ -4,6 +4,7 @@ on:
   push:
     tags:
       - "v*.*.*"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -27,18 +28,27 @@ jobs:
         run: npx --yes @vscode/vsce package
 
       - name: Publish to VS Code Marketplace
-        if: ${{ secrets.VSCE_PAT != '' }}
         env:
           VSCE_PAT: ${{ secrets.VSCE_PAT }}
-        run: npx --yes @vscode/vsce publish -p "$VSCE_PAT"
+        run: |
+          if [ -z "$VSCE_PAT" ]; then
+            echo "Error: VSCE_PAT repository secret is not set."
+            exit 1
+          fi
+          npx --yes @vscode/vsce publish --packagePath *.vsix -p "$VSCE_PAT"
 
-      - name: Publish to Open VSX Registry
-        if: ${{ secrets.OVSX_PAT != '' }}
+      - name: Publish to Open VSX Registry (optional)
         env:
           OVSX_PAT: ${{ secrets.OVSX_PAT }}
-        run: npx --yes ovsx publish -p "$OVSX_PAT"
+        run: |
+          if [ -n "$OVSX_PAT" ]; then
+            npx --yes ovsx publish *.vsix -p "$OVSX_PAT"
+          else
+            echo "Skipping Open VSX (OVSX_PAT secret not set)."
+          fi
 
       - name: Create GitHub Release with VSIX artifact
+        if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
           generate_release_notes: true

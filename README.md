@@ -10,10 +10,10 @@
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=imustakim.obsidian-atom">
-    <img src="https://img.shields.io/visual-studio-marketplace/v/imustakim.obsidian-atom?style=flat-square&color=54C7FA&label=Marketplace" alt="VS Code Marketplace" />
+    <img src="https://vsmarketplacebadges.dev/version-short/imustakim.obsidian-atom.svg?style=flat-square&color=54C7FA&label=Marketplace" alt="VS Code Marketplace" />
   </a>
   <a href="https://marketplace.visualstudio.com/items?itemName=imustakim.obsidian-atom">
-    <img src="https://img.shields.io/visual-studio-marketplace/i/imustakim.obsidian-atom?style=flat-square&color=8CE672" alt="Installs" />
+    <img src="https://vsmarketplacebadges.dev/installs-short/imustakim.obsidian-atom.svg?style=flat-square&color=8CE672" alt="Installs" />
   </a>
   <a href="https://github.com/imustakim/obsidian-atom/actions/workflows/ci.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/imustakim/obsidian-atom/ci.yml?style=flat-square&label=CI" alt="CI" />
