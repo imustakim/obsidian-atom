@@ -9,21 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=imustakim.obsidian-atom">
-    <img src="https://vsmarketplacebadges.dev/version-short/imustakim.obsidian-atom.svg?style=flat-square&color=54C7FA&label=Marketplace" alt="VS Code Marketplace" />
-  </a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=imustakim.obsidian-atom">
-    <img src="https://vsmarketplacebadges.dev/installs-short/imustakim.obsidian-atom.svg?style=flat-square&color=8CE672" alt="Installs" />
-  </a>
-  <a href="https://github.com/imustakim/obsidian-atom/actions/workflows/ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/imustakim/obsidian-atom/ci.yml?style=flat-square&label=CI" alt="CI" />
-  </a>
-  <a href="https://github.com/imustakim/obsidian-atom/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/imustakim/obsidian-atom?style=flat-square&color=F5CD62" alt="MIT License" />
-  </a>
-</p>
-
-<p align="center">
   <img src="assets/palette-preview.png" alt="Obsidian Atom and Obsidian Atom Soft preview" width="760" />
 </p>
 
